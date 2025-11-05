@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Syed Khizar Ali | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <nav class="nav">
+      <h1 class="logo">Syed Khizar Ali</h1>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="menu-toggle">&#9776;</button>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Python Developer & Agile Project Manager</h2>
+      <p><code>Building intelligent systems & managing projects efficiently.</code></p>
+      <a href="#contact" class="btn">Hire Me</a>
+    </div>
+    <div class="hero-img">
+      <img src="./images/3.jpeg" alt="Syed Khizar Ali">
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+      I'm <strong>Syed Khizar Ali</strong>, a Software Engineering student at Sindh Madressatul Islam University, Karachi.
+      I’m passionate about <strong>Python Development</strong>, <strong>Data Management</strong>, and <strong>Project Coordination</strong>.
+      As a <em>Google Certified Agile Project Manager</em>, I specialize in delivering efficient, scalable, and high-quality software solutions.
+    </p>
+  </section>
+
+  <section id="services" class="services">
+    <h2>My Skills</h2>
+    <div class="service-grid">
+      <div class="service">
+        <h3>Python Development</h3>
+        <p>Proficient in Python, Django, and data handling using Pandas, NumPy, and SQL.</p>
+      </div>
+      <div class="service">
+        <h3>Agile Project Management</h3>
+        <p>Certified in Agile methodologies with hands-on experience using Jira and Asana.</p>
+      </div>
+      <div class="service">
+        <h3>Data Management & QA</h3>
+        <p>Experience in data systems management, ensuring accuracy and compliance for global clients.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="projects">
+    <h2>Projects</h2>
+    <div class="project-grid">
+      <div>
+        <img src="./images/knock detecting door.jpeg" alt="Knock Detecting Door Lock">
+        <p><strong>Knock Detecting Door Lock</strong> — Arduino-based smart door lock authenticating users via unique knock patterns.</p>
+      </div>
+      <div>
+        <img src="./images/Cancer Segmentation.png" alt="Colorectal Cancer Segmentation" class="portfolioimage">
+        <p><strong>Colorectal Cancer Segmentation</strong> —Developed a Deep Learning model using TensorFlow & U-Net for colorectal cancer segmentation.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <form class="contact-form" action="mailto:khizeraly2004@gmail.com" method="post" enctype="text/plain">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+    <p>Or connect with me on <a href="https://linkedin.com/in/syedkhizarali19" target="_blank" style="color:#facc15;">LinkedIn</a>.</p>
+  </section>
+
+  <footer class="footer">
+    <p>© 2025 Syed Khizar Ali | Designed by Syed Khizar Ali</p>
+  </footer>
+
+  <script>
+    const menuToggle = document.querySelector('.menu-toggle');
+    const navLinks = document.querySelector('.nav-links');
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
